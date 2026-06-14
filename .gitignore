@@ -1,0 +1,9 @@
+results/
+.ipynb_checkpoints/
+*.docx
+*.pdf
+*.zip
+*.pt
+*.safetensors
+*.json
+!Vocabulary.json
